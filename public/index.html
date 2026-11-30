@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tunas | Skrining Perkembangan Anak 4-6 Tahun (KPSP)</title>
+  <meta name="description" content="Skrining perkembangan anak usia 4-6 tahun dengan KPSP: mini-game 2D, lembar observasi, dan hasil otomatis.">
+  <meta name="theme-color" content="#FBF3E4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/session.css">
+  <link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Lewati ke konten</a>
+
+  <div class="page">
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#" id="brandLink" aria-label="Tunas, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect width="40" height="40" rx="13" fill="#22302B"/>
+            <path d="M20 30c0-8 3-13 9-16-1 8-4 12-9 16Z" fill="#F4C542"/>
+            <path d="M20 30c0-6-2-10-7-12 .8 6 3 9 7 12Z" fill="#2A9D8F"/>
+            <path d="M20 31V17" stroke="#FBF3E4" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>Tunas</strong><small>Skrining tumbuh kembang</small></span>
+      </a>
+      <nav class="topnav" aria-label="Navigasi utama">
+        <button class="nav-btn" id="guideBtn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M8 7h8M8 10.5h5"/></svg>
+          <span>Panduan</span>
+        </button>
+        <button class="nav-btn" id="historyBtn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/></svg>
+          <span>Riwayat</span>
+        </button>
+        <button class="icon-btn" id="voiceBtn" type="button" aria-pressed="true" aria-label="Matikan suara panduan">
+          <svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="m16 9 5 5m0-5-5 5"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <span class="footer-dot" aria-hidden="true"></span>
+        <p><strong>Tunas</strong> memakai item KPSP untuk usia 48-72 bulan. Ini alat bantu skrining, bukan diagnosis.</p>
+      </div>
+      <p class="footer-meta">Data anak tersimpan hanya di perangkat ini.</p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data/domains.js"></script>
+  <script src="js/data/banks.js"></script>
+  <script src="js/data/groups/48.js"></script>
+  <script src="js/data/groups/54.js"></script>
+  <script src="js/data/groups/60.js"></script>
+  <script src="js/data/groups/66.js"></script>
+  <script src="js/data/groups/72.js"></script>
+  <script src="js/data/scoring.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/games/core.js"></script>
+  <script src="js/games/stack.js"></script>
+  <script src="js/games/colors.js"></script>
+  <script src="js/games/longer.js"></script>
+  <script src="js/games/commands.js"></script>
+  <script src="js/games/quiz.js"></script>
+  <script src="js/games/draw.js"></script>
+  <script src="js/screens/home.js"></script>
+  <script src="js/screens/guide.js"></script>
+  <script src="js/screens/history.js"></script>
+  <script src="js/screens/session.js"></script>
+  <script src="js/screens/result.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
